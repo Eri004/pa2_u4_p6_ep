@@ -18,7 +18,7 @@ public class ReporteService {
     ReporteRepositoryImpl reporteRepository;
 
     public List<Reporte> buscarTodos(){
-        return (List<Reporte>)this.reporteRepository.listAll();
+        return this.reporteRepository.listAll();
     }
     public void crearReporte(Reporte reporte) {
        this.reporteRepository.persist(reporte);
